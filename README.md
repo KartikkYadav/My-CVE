@@ -1,6 +1,6 @@
 # Concert Ticket Ordering System — Security Findings
 
-This repository contains four vulnerability submission drafts identified during authorized testing of a self-owned virtual machine.
+This repository contains vulnerability research drafts from authorized testing of a self-owned virtual machine.
 
 ## Findings
 
@@ -19,6 +19,7 @@ This repository contains four vulnerability submission drafts identified during 
 
 ## Notes
 
-- These documents are submission drafts, not confirmation that CVE IDs have been assigned.
+- These are submission drafts, not confirmation that CVE IDs have been assigned.
 - Replace `[Researcher Name / Handle]` with the intended researcher credit before publication.
+- Do not publish live credentials, session data, or payloads that expose another user's secrets.
 - Reproduce proof-of-concept steps only in an authorized test environment.
